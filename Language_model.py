@@ -1,4 +1,4 @@
-# Skriven av Gustav Andersson (20041202-4291) and Philip Sjöqvist (20040420-1477)
+# Skriven av Gustav XXXXXXXX (XXXXXXXX-XXXX) and Philip Sjöqvist (20040420-XXXX)
 # 2025-11-19
 # Denna koden använder en language model för att generera text baserat på tre olika böcker. Modellen 
 # genererar två typer av text, den mest sannolika texten och en slumpmässig text baserat på sannolikhet. 
